@@ -1,342 +1,342 @@
 {
-  "date": "2026-12-30",
-  "market_sentiment": "Neutre",
-  "generated_at": "2026-12-30T23:39:42+00:00",
+  "date": "2026-12-31",
+  "market_sentiment": "Haussier",
+  "generated_at": "2026-12-31T23:31:43+00:00",
   "recos": {
     "CABC": {
       "nom": "SICABLE COTE D'IVOIRE",
-      "recommandation": "Achat modéré",
-      "justification": "Le titre présente une valorisation attractive avec un PER modéré et un score IA élevé. Le repli récent offre un point d'entrée intéressant à court terme avant stabilisation.",
+      "recommandation": "Achat fort",
+      "justification": "Avec un PER attractif sous les 10 et un RSI à 39 en zone d'accumulation, le titre offre un excellent point d'entrée pour capter le dynamisme du secteur industriel.",
       "sentiment_web": "Positif",
       "sources": []
     },
     "NSBC": {
       "nom": "NSIA BANQUE COTE D'IVOIRE",
       "recommandation": "Achat fort",
-      "justification": "Avec un RSI en zone de survente (29) et d'excellents fondamentaux couplés à un score IA maximal, le titre offre une opportunité idéale de rebond technique à horizon 15 jours.",
+      "justification": "Le titre frôle la zone de survente (RSI 30) tout en affichant une valorisation modérée et d'excellents fondamentaux bancaires, annonçant un rebond technique imminent.",
       "sentiment_web": "Positif",
       "sources": []
     },
     "ORGT": {
       "nom": "ORAGROUP TOGO",
-      "recommandation": "Achat modéré",
-      "justification": "Son PER sous les 9x et son score IA élevé compensent l'atonie récente des cours. Le titre amorce une phase de consolidation propice à l'accumulation.",
-      "sentiment_web": "Neutre",
+      "recommandation": "Achat fort",
+      "justification": "Son PER très décoté à 8,32 et son score élevé en font une cible de choix dans un marché haussier, d'autant que le RSI à 37 laisse une marge de progression importante.",
+      "sentiment_web": "Positif",
       "sources": []
     },
-    "SNTS": {
-      "nom": "SONATEL SENEGAL",
-      "recommandation": "Conservation",
-      "justification": "Bien que leader incontesté de la cote avec d'excellents résultats, le RSI à 70 signale une surchauffe à court terme. Il est prudent d'attendre un repli avant de renforcer.",
+    "BICB": {
+      "nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
+      "recommandation": "Achat modéré",
+      "justification": "La valeur affiche une trajectoire stable avec un PER raisonnable et un RSI neutre qui permet de se positionner sereinement sur cette banque en croissance.",
       "sentiment_web": "Positif",
       "sources": []
     },
     "ETIT": {
       "nom": "Ecobank Transnational Incorporated TOGO",
-      "recommandation": "Achat modéré",
-      "justification": "La valorisation reste extrêmement décotée (PER de 2,56) avec une dynamique positive récente et un RSI neutre laissant une marge de progression.",
-      "sentiment_web": "Neutre",
+      "recommandation": "Achat fort",
+      "justification": "Soutenue par un fort volume (+6% ce jour) et un PER exceptionnellement bas de 2,77, l'action bénéficie d'une forte dynamique haussière à court terme.",
+      "sentiment_web": "Positif",
       "sources": []
     },
     "NEIC": {
       "nom": "NEI-CEDA COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Le titre atteint une zone de surachat technique (RSI 70) après une forte progression. Des prises de bénéfices sont probables sur les prochaines séances.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "SMBC": {
-      "nom": "SMB COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Les fondamentaux demeurent solides mais le cours stagne dans un canal neutre avec un RSI médian. Aucun catalyseur immédiat ne justifie une prise de position agressive.",
+      "justification": "Bien que les fondamentaux restent sains, le RSI à 70 signale une situation de surachat qui invite à temporiser les nouveaux achats à cet horizon.",
       "sentiment_web": "Neutre",
       "sources": []
     },
     "STBC": {
       "nom": "SITAB COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Avec un RSI proche de 70 et une valorisation conforme à ses moyennes historiques, le potentiel de hausse supplémentaire à 15 jours paraît limité.",
+      "justification": "Le titre poursuit sa progression (+2,43%) mais atteint un RSI de 70, augmentant la probabilité de prises de bénéfices à court terme.",
       "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "SPHC": {
+      "nom": "SAPH COTE D'IVOIRE",
+      "recommandation": "Achat fort",
+      "justification": "Le titre combine une valorisation très avantageuse (PER 7,73) et un momentum favorable porté par la bonne orientation des cours du caoutchouc naturel.",
+      "sentiment_web": "Positif",
       "sources": []
     },
     "SGBC": {
       "nom": "SOCIETE GENERALE COTE D'IVOIRE",
       "recommandation": "Achat modéré",
-      "justification": "Valeur bancaire de référence affichant une régularité exemplaire et un RSI équilibré à 47. Elle constitue un placement défensif pertinent dans un marché neutre.",
+      "justification": "Valeur de fond de portefeuille par excellence, son RSI à 47 et sa valorisation équilibrée offrent une opportunité d'achat à risque modéré.",
       "sentiment_web": "Positif",
       "sources": []
     },
-    "BICB": {
-      "nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
-      "recommandation": "Conservation",
-      "justification": "Le titre affiche une trajectoire stable avec des multiples de valorisation en ligne avec le secteur bancaire régional. Pas d'urgence à intervenir à court terme.",
+    "SMBC": {
+      "nom": "SMB COTE D'IVOIRE",
+      "recommandation": "Achat modéré",
+      "justification": "La valeur présente un profil de rendement défensif solide avec des ratios bien équilibrés (RSI 51, PER 10,5) dans un climat de marché porteur.",
       "sentiment_web": "Neutre",
       "sources": []
     },
-    "BOAM": {
-      "nom": "BANK OF AFRICA MALI",
-      "recommandation": "Conservation",
-      "justification": "Malgré un RSI proche de la survente, le PER élevé par rapport aux pairs et le contexte macroéconomique local invitent à la prudence à court terme.",
+    "BOAC": {
+      "nom": "BANK OF AFRICA COTE D'IVOIRE",
+      "recommandation": "Achat modéré",
+      "justification": "Le repli récent de près de 3% a ramené le RSI à 36, offrant une opportunité de rebond à court terme sur l'une des filiales BOA les plus rentables.",
       "sentiment_web": "Neutre",
       "sources": []
     },
     "BOAB": {
       "nom": "BANK OF AFRICA BENIN",
       "recommandation": "Conservation",
-      "justification": "La valeur présente une rentabilité reconnue mais son PER supérieur à 16x limite le potentiel de hausse immédiat dans une phase de marché attentiste.",
-      "sentiment_web": "Positif",
+      "justification": "Malgré un RSI à 30 favorable à un rebond technique, son PER de près de 16 reste élevé par rapport à ses pairs du secteur.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "BOAM": {
+      "nom": "BANK OF AFRICA MALI",
+      "recommandation": "Conservation",
+      "justification": "Le titre se stabilise en zone de survente (RSI 31), mais la prudence s'impose face aux incertitudes opérationnelles locales pesant sur la filiale.",
+      "sentiment_web": "Neutre",
       "sources": []
     },
     "CIEC": {
       "nom": "CIE COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Bien que le RSI à 25 indique une survente prononcée, le PER élevé (17,79) incite à attendre une confirmation de retournement avant d'acheter.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "UNXC": {
-      "nom": "UNIWAX COTE D'IVOIRE",
-      "recommandation": "Vente",
-      "justification": "Le titre reste pénalisé par des résultats négatifs et une absence de visibilité financière, rendant le rebond technique trop spéculatif malgré un RSI bas.",
+      "justification": "Bien que le titre soit lourdement survendu (RSI 21 après -6,59%), son PER élevé incite à attendre une stabilisation claire des cours avant tout rachat.",
       "sentiment_web": "Négatif",
-      "sources": []
-    },
-    "SPHC": {
-      "nom": "SAPH COTE D'IVOIRE",
-      "recommandation": "Achat modéré",
-      "justification": "Bénéficiant d'un PER très attractif (7,78) et d'un RSI équilibré, la valeur offre un profil rendement/risque favorable à court terme.",
-      "sentiment_web": "Positif",
       "sources": []
     },
     "SIBC": {
       "nom": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
       "recommandation": "Achat modéré",
-      "justification": "La banque est excessivement sanctionnée avec un RSI tombé à 25, ouvrant la voie à un rebond technique imminent sur un dossier de grande qualité.",
+      "justification": "En situation manifeste de survente (RSI 26) et avec une amorce de stabilisation ce jour, la banque ivoirienne est prête pour un rattrapage technique.",
       "sentiment_web": "Positif",
       "sources": []
     },
     "SCRC": {
       "nom": "SUCRIVOIRE COTE D'IVOIRE",
-      "recommandation": "Vente",
-      "justification": "Malgré un RSI extrêmement déprimé à 16, l'absence de rentabilité et la dégradation opérationnelle continue invitent à rester à l'écart.",
+      "recommandation": "Conservation",
+      "justification": "Le RSI extrême de 18 peut tenter les profils spéculatifs pour un rebond, mais l'absence de bénéfices nets invite à la plus grande prudence.",
       "sentiment_web": "Négatif",
       "sources": []
     },
-    "NTLC": {
-      "nom": "NESTLE COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Le titre s'approche d'une zone de survente (RSI 34) mais le PER actuel reste exigeant compte tenu des incertitudes sur les marges bénéficiaires.",
-      "sentiment_web": "Neutre",
+    "UNXC": {
+      "nom": "UNIWAX COTE D'IVOIRE",
+      "recommandation": "Vente",
+      "justification": "Pénalisé par des résultats négatifs récurrents, le titre demeure sous pression malgré sa survente apparente et ne présente aucun catalyseur de reprise.",
+      "sentiment_web": "Négatif",
       "sources": []
     },
     "TTLS": {
       "nom": "TOTALENERGIES MARKETING SENEGAL",
-      "recommandation": "Achat modéré",
-      "justification": "Bénéficiant du meilleur score IA du panel et d'un profil de dividende solide, le titre présente une opportunité de positionnement malgré une liquidité technique erratique reflétée par le RSI.",
-      "sentiment_web": "Positif",
-      "sources": []
-    },
-    "PALC": {
-      "nom": "PALM COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Bien que le PER reste très attractif à 7,55x, le RSI à 72 signale une zone de surachat à court terme invitant à temporiser avant de nouveaux achats.",
-      "sentiment_web": "Positif",
+      "justification": "La valorisation reste élevée (PER 16,34) et l'indicateur RSI à 0 dénote une absence d'activité récente, justifiant une attitude attentiste.",
+      "sentiment_web": "Neutre",
       "sources": []
     },
     "SOGC": {
       "nom": "SOGB COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Le titre consolide après de récentes hausses sur les cours du caoutchouc, affichant une valorisation en ligne avec sa moyenne sectorielle.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "PRSC": {
-      "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
       "recommandation": "Achat modéré",
-      "justification": "La nette impulsion haussière (+6,85%) soutenue par un RSI équilibré à 57 laisse entrevoir une poursuite de la dynamique favorable à court terme.",
+      "justification": "Le repli du jour offre un point d'entrée intéressant sur un titre au PER raisonnable et au RSI équilibré (54). La dynamique globale du marché haussier devrait soutenir le titre à court terme.",
       "sentiment_web": "Positif",
       "sources": []
     },
-    "ORAC": {
-      "nom": "ORANGE COTE D'IVOIRE",
+    "SNTS": {
+      "nom": "SONATEL SENEGAL",
       "recommandation": "Conservation",
-      "justification": "Valeur défensive de premier plan affichant une bonne tenue, mais son PER approchant 20x et un RSI à 65 limitent le potentiel d'appréciation immédiat.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "LNBB": {
-      "nom": "LOTERIE NATIONALE DU BENIN",
-      "recommandation": "Achat modéré",
-      "justification": "Le rebond marqué de près de 6% avec un RSI neutre à 48 offre un point d'entrée intéressant sur un titre à forte capacité distributive.",
-      "sentiment_web": "Positif",
-      "sources": []
-    },
-    "BOAC": {
-      "nom": "BANK OF AFRICA COTE D'IVOIRE",
-      "recommandation": "Achat modéré",
-      "justification": "Le titre bancaire affiche une belle dynamique journalière (+3,96%) couplée à un PER raisonnable (12,99x) et des indicateurs techniques non surchauffés.",
-      "sentiment_web": "Positif",
-      "sources": []
-    },
-    "BOABF": {
-      "nom": "BANK OF AFRICA BURKINA FASO",
-      "recommandation": "Conservation",
-      "justification": "La progression du jour est encourageante, mais le multiple de valorisation (PER 18,06x) est relativement exigeant par rapport aux pairs du secteur bancaire.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "ECOC": {
-      "nom": "ECOBANK COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Malgré de bons fondamentaux financiers, le RSI atteignant le seuil de surachat de 70 incite à différer les achats pour guetter un repli technique.",
+      "justification": "Malgré une valorisation toujours attractive (PER sous les 10), le RSI atteint le seuil de surachat à 70, incitant à une temporisation à 15 jours. La valeur reste toutefois un pilier défensif incontournable de la BRVM.",
       "sentiment_web": "Positif",
       "sources": []
     },
     "SDCC": {
       "nom": "SODE COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Le titre stagne dans une phase de consolidation neutre avec de faibles volumes et une absence de catalyseur immédiat.",
+      "justification": "Le titre affiche une bonne tenue technique avec un RSI à 59, mais son PER de 17 limite le potentiel d'appréciation immédiat. Une phase de consolidation reste le scénario le plus probable.",
       "sentiment_web": "Neutre",
       "sources": []
     },
-    "BBGC": {
-      "nom": "BRIDGE BANK GROUP COTE D'IVOIRE",
+    "PRSC": {
+      "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Une valorisation correcte mais un momentum atone et un score IA moyen recommandent de maintenir les positions existantes sans renfort.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "BICC": {
-      "nom": "BICI COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Le PER attractif de 12,84x est contrebalancé par une neutralité technique quasi totale à court terme sur le carnet d'ordres.",
+      "justification": "Le titre stagne avec des volumes souvent limités et un PER de près de 17. Le RSI à 58 traduit une stabilité qui n'appelle pas de prise de position agressive à court terme.",
       "sentiment_web": "Neutre",
       "sources": []
     },
     "BOAS": {
       "nom": "BANK OF AFRICA SENEGAL",
       "recommandation": "Achat modéré",
-      "justification": "Le rebond de 2,5% combiné à un RSI modéré de 40 et un PER décoté de 12,98x offre une fenêtre d'achat attrayante sur 15 jours.",
+      "justification": "La dynamique haussière du jour (+2,63%) s'appuie sur un RSI neutre (50) et un PER attractif de 13. Le contexte bancaire régional porteur offre un potentiel de progression à deux semaines.",
       "sentiment_web": "Positif",
       "sources": []
     },
     "CBIBF": {
       "nom": "CORIS BANK INTERNATIONAL BURKINA FASO",
+      "recommandation": "Achat fort",
+      "justification": "Forte impulsion haussière (+7,49%) sans être en zone de surachat (RSI 53), portée par d'excellents fondamentaux. Le titre bénéficie d'un puissant momentum qui devrait se poursuivre à court terme.",
+      "sentiment_web": "Positif",
+      "sources": []
+    },
+    "BBGC": {
+      "nom": "BRIDGE BANK GROUP COTE D'IVOIRE",
+      "recommandation": "Achat modéré",
+      "justification": "La tendance haussière se confirme avec une progression régulière et un RSI solide à 64. La valeur continue d'attirer des flux acheteurs dans un marché globalement favorable.",
+      "sentiment_web": "Positif",
+      "sources": []
+    },
+    "BOABF": {
+      "nom": "BANK OF AFRICA BURKINA FASO",
       "recommandation": "Conservation",
-      "justification": "Valeur bancaire résiliente mais actuellement figée dans un canal horizontal, invitant à la patience en attendant les résultats annuels.",
+      "justification": "Avec un PER supérieur à 18, le titre est richement valorisé par rapport à ses pairs bancaires. L'absence de catalyseur immédiat et la stagnation du jour invitent à garder ses positions sans renforcer.",
       "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "SLBC": {
+      "nom": "SOLIBRA COTE D'IVOIRE",
+      "recommandation": "Achat fort",
+      "justification": "Le net rebond (+6,67%) valide un retour d'intérêt des investisseurs, tandis que le RSI à 50 laisse une marge de progression significative. Le titre amorce un rattrapage tactique évident.",
+      "sentiment_web": "Positif",
+      "sources": []
+    },
+    "LNBB": {
+      "nom": "LOTERIE NATIONALE DU BENIN",
+      "recommandation": "Conservation",
+      "justification": "Le titre évolue sans volatilité majeure avec un RSI à l'équilibre parfait (50). Son profil de rendement élevé justifie la conservation, mais l'absence de momentum limite les gains rapides à 15 jours.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "PALC": {
+      "nom": "PALM COTE D'IVOIRE",
+      "recommandation": "Conservation",
+      "justification": "Bien que le PER soit très bon marché (7,97), le RSI à 77 signale une zone de surachat marqué après la hausse du jour. Un risque de prise de bénéfices à court terme conseille d'attendre un repli avant d'acheter.",
+      "sentiment_web": "Positif",
+      "sources": []
+    },
+    "BICC": {
+      "nom": "BICI COTE D'IVOIRE",
+      "recommandation": "Conservation",
+      "justification": "Le score IA moyen et un RSI bas (42) reflètent un manque de catalyseur à court terme malgré une valorisation correcte. La valeur reste neutre dans l'attente de nouveaux volumes.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "BNBC": {
+      "nom": "BERNABE COTE D'IVOIRE",
+      "recommandation": "Vente",
+      "justification": "Le multiple de valorisation est excessif (PER > 500) et la dynamique technique reste baissière avec un RSI sous 40. Il convient d'arbitrer la position vers des valeurs plus rentables de la cote.",
+      "sentiment_web": "Négatif",
       "sources": []
     },
     "SICC": {
       "nom": "SICOR COTE D'IVOIRE",
       "recommandation": "Vente",
-      "justification": "L'absence de rentabilité visible (PER indéterminé) et l'illiquidité chronique justifient un arbitrage vers des valeurs agro-industrielles plus lisibles.",
-      "sentiment_web": "Négatif",
-      "sources": []
-    },
-    "SLBC": {
-      "nom": "SOLIBRA COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Le brasseur subit une légère pression vendeuse, mais son niveau de PER modéré suggère de conserver en surveillant la stabilisation du cours.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "SAFC": {
-      "nom": "SAFCA COTE D'IVOIRE",
-      "recommandation": "Vente",
-      "justification": "Le PER très excessif à 42,84x combiné à une survente extrême (RSI à 6) dénote un désintérêt structurel et un risque de correction prolongée.",
+      "justification": "L'absence de rentabilité structurelle et la faible liquidité du titre rendent la valeur peu attrayante. Dans un marché haussier, le coût d'opportunité est trop élevé pour conserver ce titre.",
       "sentiment_web": "Négatif",
       "sources": []
     },
     "ONTBF": {
       "nom": "ONATEL BURKINA FASO",
       "recommandation": "Conservation",
-      "justification": "Le titre télécoms offre un rendement appréciable mais reste freiné par un contexte opérationnel contraint et une trajectoire de cours plate.",
+      "justification": "Le titre peine à retrouver une dynamique positive avec un RSI à 43 dans un environnement opérationnel contraignant. Le dividende limite la baisse, justifiant un maintien défensif sans achat.",
       "sentiment_web": "Neutre",
       "sources": []
     },
-    "FTSC": {
-      "nom": "FILTISAC COTE D'IVOIRE",
+    "NTLC": {
+      "nom": "NESTLE COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "Proche de la zone de survente (RSI 33), le titre pourrait amorcer un rebond technique à court terme. Toutefois, sa valorisation élevée (PER 43,58) incite à la prudence dans un marché neutre.",
+      "justification": "Le léger rebond (+2,05%) permet de stabiliser le cours, mais la configuration technique reste fragile (RSI 43). Il est préférable d'attendre une confirmation de retournement avant de se repositionner.",
       "sentiment_web": "Neutre",
       "sources": []
     },
-    "SIVC": {
-      "nom": "ERIUM COTE D’IVOIRE",
+    "SAFC": {
+      "nom": "SAFCA COTE D'IVOIRE",
       "recommandation": "Vente",
-      "justification": "Le titre accuse une violente baisse (-7,33%) et conserve un PER très lourd à 68,2. La dynamique baissière récente conseille d'alléger ses positions en attendant un point d'inflexion.",
+      "justification": "Bien que le RSI à 7 indique une situation d'extrême survente, le PER de 42 et la dégradation continue des cours dénotent une grande défiance. Un éventuel rebond technique devra être mis à profit pour solder la ligne.",
       "sentiment_web": "Négatif",
       "sources": []
     },
-    "ABJC": {
-      "nom": "SERVAIR ABIDJAN COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Bien que la dynamique récente soit positive (+3,52%), le RSI atteint le seuil de surachat à 70. Il convient de conserver ses lignes en sécurisant ses gains, sans initier de nouveaux achats.",
-      "sentiment_web": "Positif",
-      "sources": []
-    },
-    "BOAN": {
-      "nom": "BANK OF AFRICA NIGER",
+    "ECOC": {
+      "nom": "ECOBANK COTE D'IVOIRE",
       "recommandation": "Vente",
-      "justification": "Le niveau de valorisation est excessif avec un PER supérieur à 238 et un RSI tendu (65). Le potentiel d'appréciation à 15 jours est largement bridé face au risque de correction.",
+      "justification": "Malgré la hausse du jour, le score IA dégradé (4/10) et un RSI en surachat prononcé (73) signalent un essoufflement imminent. C'est une opportunité tactique idéale pour prendre des bénéfices à 15 jours.",
       "sentiment_web": "Neutre",
       "sources": []
     },
     "TTLC": {
       "nom": "TOTALENERGIES MARKETING COTE D'IVOIRE",
-      "recommandation": "Achat modéré",
-      "justification": "Le dossier affiche des fondamentaux résilients, un PER raisonnable (20,34) et une dynamique haussière saine (+3,39% avec RSI 53). Son profil de dividende attractif soutient la valeur.",
-      "sentiment_web": "Positif",
-      "sources": []
-    },
-    "CFAC": {
-      "nom": "CFAO MOTORS COTE D'IVOIRE",
       "recommandation": "Conservation",
-      "justification": "L'action évolue dans une zone d'équilibre avec un RSI à 52 et une variation quasi nulle. Les multiples actuels sont stables, justifiant le maintien des positions.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "SHEC": {
-      "nom": "VIVO ENERGY COTE D'IVOIRE",
-      "recommandation": "Conservation",
-      "justification": "Vivo Energy offre un profil défensif solide avec un PER modéré (20,69) et un RSI équilibré (49). Le titre reste stable et adapté pour traverser une phase de marché neutre.",
-      "sentiment_web": "Neutre",
-      "sources": []
-    },
-    "SDSC": {
-      "nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
-      "recommandation": "Vente",
-      "justification": "Avec un PER déconnecté de plus de 190 et un RSI approchant la zone de surachat (63), le couple rendement/risque à court terme est défavorable. Il est opportun de matérialiser ses plus-values.",
+      "justification": "Le titre affiche un RSI équilibré à 51 et une valorisation sectorielle convenable, justifiant une position d'attente à court terme malgré le repli du jour.",
       "sentiment_web": "Neutre",
       "sources": []
     },
     "STAC": {
       "nom": "SETAO COTE D'IVOIRE",
       "recommandation": "Vente",
-      "justification": "Le titre se trouve en zone de surachat prononcé (RSI 73) sur fond de résultats structurellement déficitaires (PER indisponible). Le risque de consolidation technique est très élevé.",
+      "justification": "En zone de surachat avec un RSI à 74 et en l'absence de visibilité sur les bénéfices (PER indisponible), une prise de bénéfices s'impose à cet horizon.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "CFAC": {
+      "nom": "CFAO MOTORS COTE D'IVOIRE",
+      "recommandation": "Conservation",
+      "justification": "Le titre stagne avec des indicateurs techniques neutres et un PER relativement élevé qui limite le potentiel d'appréciation immédiat.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "SDSC": {
+      "nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
+      "recommandation": "Vente",
+      "justification": "La valorisation est excessivement tendue avec un PER approchant 192 et un RSI à 65 qui signale un essoufflement probable du mouvement.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "FTSC": {
+      "nom": "FILTISAC COTE D'IVOIRE",
+      "recommandation": "Conservation",
+      "justification": "Le net rebond de séance s'appuie sur un RSI modéré de 42, mais le PER élevé invite à la prudence avant tout renforcement.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "SHEC": {
+      "nom": "VIVO ENERGY COTE D'IVOIRE",
+      "recommandation": "Conservation",
+      "justification": "Le repli récent maintient le titre à un niveau de RSI attractif (47) sur un PER cohérent pour le secteur de la distribution d'hydrocarbures.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "SIVC": {
+      "nom": "ERIUM COTE D’IVOIRE",
+      "recommandation": "Vente",
+      "justification": "La forte hausse journalière semble spéculative au regard d'un PER de 72 et d'un score fondamental dégradé, offrant une bonne opportunité de sortie.",
       "sentiment_web": "Négatif",
       "sources": []
     },
-    "BNBC": {
-      "nom": "BERNABE COTE D'IVOIRE",
+    "ABJC": {
+      "nom": "SERVAIR ABIDJAN COTE D'IVOIRE",
+      "recommandation": "Conservation",
+      "justification": "Malgré la correction du jour, les ratios restent acceptables et le RSI à 57 n'indique pas de panique vendeuse.",
+      "sentiment_web": "Neutre",
+      "sources": []
+    },
+    "UNLC": {
+      "nom": "UNILEVER COTE D'IVOIRE",
       "recommandation": "Vente",
-      "justification": "Pénalisé par un score IA faible (3/10) et un multiple de valorisation prohibitif (PER > 540), le titre manque d'attrait opérationnel. Un arbitrage vers des valeurs de rendement est préférable.",
+      "justification": "Le niveau de PER exorbitant et la faiblesse récurrente des fondamentaux rendent le profil rendement/risque très défavorable à court terme.",
       "sentiment_web": "Négatif",
       "sources": []
     },
     "SEMC": {
       "nom": "EVIOSYS PACKAGING SIEM COTE D'IVOIRE",
       "recommandation": "Vente",
-      "justification": "Le niveau de PER (837) est disproportionné par rapport aux capacités bénéficiaires de la société. Le manque de catalyseurs haussiers expose le titre à une atonie prolongée.",
+      "justification": "Une valorisation totalement déconnectée des bénéfices et un manque de catalyseur haussier plaident pour un allègement de position.",
       "sentiment_web": "Négatif",
       "sources": []
     },
-    "UNLC": {
-      "nom": "UNILEVER COTE D'IVOIRE",
+    "BOAN": {
+      "nom": "BANK OF AFRICA NIGER",
       "recommandation": "Vente",
-      "justification": "Entre des fondamentaux fragiles (score IA 3/10) et une surévaluation manifeste (PER 590), la valeur n'offre aucune marge de sécurité. Il est recommandé de s'en désengager.",
-      "sentiment_web": "Négatif",
+      "justification": "Le titre est en surachat critique (RSI à 77) après une envolée de plus de 7%, ce qui justifie un arbitrage rapide face à un PER très dégradé.",
+      "sentiment_web": "Positif",
+      "sources": []
+    },
+    "ORAC": {
+      "nom": "ORANGE COTE D'IVOIRE",
+      "recommandation": "Vente",
+      "justification": "Bien que valeur de référence de la BRVM, son RSI à 76 après un fort rallye annonce une consolidation technique imminente à horizon 15 jours.",
+      "sentiment_web": "Positif",
       "sources": []
     }
   }
